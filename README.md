@@ -36,3 +36,7 @@ bun install
 ```bash
 bun dev
 ```
+
+---
+
+Maintained by [Mohamed Gado](https://www.mohamedgado.com).
